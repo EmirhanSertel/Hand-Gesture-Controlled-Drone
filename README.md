@@ -28,14 +28,13 @@ The system follows a simple computer vision and machine learning pipeline:
 - Custom dataset collection script
 - TensorFlow/Keras MLP gesture classifier
 - Live gesture prediction with confidence score
-- Demo media and project report included
+- YouTube demo link and project report included
 - English and Turkish documentation
 
 ## Repository Structure
 
 ```text
 Hand-Gesture-Controlled-Drone/
-  assets/
   docs/
     project-report.docx
   src/
@@ -168,7 +167,7 @@ Sistem temel olarak şu akışla çalışır:
 - Özel veri seti toplama scripti
 - TensorFlow/Keras MLP hareket sınıflandırıcı
 - Güven skoru ile canlı hareket tahmini
-- Demo medya ve proje raporu
+- YouTube demo linki ve proje raporu
 - İngilizce ve Türkçe dokümantasyon
 
 ## Kurulum
