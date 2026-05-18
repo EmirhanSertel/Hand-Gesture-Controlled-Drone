@@ -1,4 +1,4 @@
-# Hand Gesture Controlled Drone
+﻿# Hand Gesture Controlled Drone
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
 ![MediaPipe](https://img.shields.io/badge/MediaPipe-Hand%20Landmarks-orange)
@@ -98,7 +98,7 @@ Generated outputs:
 ```text
 models/gesture_mlp_model.h5
 models/label_map.json
-assets/training_curves.png
+training_curves.png
 ```
 
 ### 3. Run Real-Time Gesture Recognition
@@ -221,7 +221,7 @@ Oluşturulan çıktılar:
 ```text
 models/gesture_mlp_model.h5
 models/label_map.json
-assets/training_curves.png
+training_curves.png
 ```
 
 ### 3. Gerçek Zamanlı Hareket Tanıma
