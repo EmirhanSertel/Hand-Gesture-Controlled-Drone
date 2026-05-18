@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Generated outputs
+assets/training_curves.png
+
+# Keep these tracked only when the project dataset/model is intentionally ready.
+# data/*.csv
+# models/*.h5
+# models/*.keras
