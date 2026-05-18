@@ -138,12 +138,6 @@ The current repository focuses on the hand gesture recognition layer. A real dro
 - scikit-learn
 - Matplotlib
 
-## Team
-
-- Emirhan Sertel
-- Alper Ceylan
-- Ahmet Bugra Kaplan
-
 ## Notes
 
 The dataset and model can be regenerated with the scripts in `src/`. If you already have a collected dataset or trained model, place them under `data/` and `models/` with the filenames shown above.
@@ -267,12 +261,6 @@ Bu repo el hareketi tanıma katmanına odaklanır. Gerçek drone entegrasyonu i�
 - Pandas
 - scikit-learn
 - Matplotlib
-
-## Ekip
-
-- Emirhan Sertel
-- Alper Ceylan
-- Ahmet Bugra Kaplan
 
 ## Notlar
 
