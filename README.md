@@ -9,9 +9,8 @@ This project recognizes hand direction gestures in real time and turns them into
 
 ## Demo Video
 
-[![Demo Video](assets/demo-thumbnail.jpg)](https://youtu.be/CrZSGM35mRQ)
-
-You can also find the local demo file at [`assets/demo.mp4`](assets/demo.mp4).
+- [Watch the demo on YouTube](https://youtu.be/CrZSGM35mRQ)
+- [Download/view the local demo video](assets/demo.mp4)
 
 ## Project Overview
 
@@ -39,7 +38,6 @@ The system follows a simple computer vision and machine learning pipeline:
 Hand-Gesture-Controlled-Drone/
   assets/
     demo.mp4
-    demo-thumbnail.jpg
   data/
     README.md
   docs/
@@ -163,9 +161,8 @@ Bu proje, el yön hareketlerini gerçek zamanlı olarak algılar ve bu hareketle
 
 ## Demo Videosu
 
-[![Demo Videosu](assets/demo-thumbnail.jpg)](https://youtu.be/CrZSGM35mRQ)
-
-Yerel demo dosyası ayrıca [`assets/demo.mp4`](assets/demo.mp4) konumunda bulunur.
+- [YouTube demo videosunu izleyin](https://youtu.be/CrZSGM35mRQ)
+- [Yerel demo videosunu görüntüleyin/indirin](assets/demo.mp4)
 
 ## Proje Özeti
 
